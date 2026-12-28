@@ -9,14 +9,14 @@ draft: false
 
 [认证链接](https://university.aliyun.com/)
 
-#获取api key
+# 获取api key
 
 [百炼密钥](https://bailian.console.aliyun.com/cn-beijing/flow-agent/settings/api-key)
 ![创建密钥](https://image.ikaros.page/Snipaste_2026-12-28_14-43-06.png)
 ![随便填写](https://image.ikaros.page/Snipaste_2026-12-28_14-48-48.png)
 ![创建](https://image.ikaros.page/Snipaste_2026-12-28_14-51-21.png)
 
-#下载DeepSeek harness
+# 下载DeepSeek harness
 [下载链接](https://www.deepseek.com/en/harness/)
 ![打开设置](https://image.ikaros.page/20261228150538430.png)
 ![添加供应商](https://image.ikaros.page/20261228150936446.png)
