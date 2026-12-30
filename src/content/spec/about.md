@@ -1,23 +1,14 @@
-# About Page
+# 关于我
 
-我还没想好怎么写这个界面，就先放几张图片吧。
+你好，我是 IKAROS。
 
-![about_1 .webp](https://image.ikaros.page/6905c809bd354.webp)
+一个喜欢折腾技术的人。平时维护一台 VPS，跑着博客和几个自托管服务；AI 工具用得很重，喜欢把重复劳动自动化。偶尔写写小说，也记录一些学习笔记。
 
-> 牛首山拍的
+## 这个博客
 
-![about_2.webp](https://image.ikaros.page/6905c80a8c109.webp)
+技术笔记、学习整理、生活碎片。更新随缘，写下来的都是自己踩过或想通的。
 
-> 浦口码头的船，看着挺小的实际很大
+## 联系
 
-![about_3.webp](https://image.ikaros.page/6905c809307d9.webp)
-
-> 还是浦口码头拍的
-
-![about_4.webp](https://image.ikaros.page/6905c8096e1ca.webp)
-
-> 华山
-
-![about_5.webp](https://image.ikaros.page/6905c8093ff7e.webp)
-
-> 老家的云
+- GitHub：[Uranus-Queen](https://github.com/Uranus-Queen)
+- 博客：[ikaros.page](https://ikaros.page)
