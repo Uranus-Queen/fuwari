@@ -102,13 +102,14 @@ draft: false
 
 ---
 
-## 常见问题
-
 **Q：免费额度用完了会扣钱吗？**
+
 A：不用担心。单个模型的 100 万 tokens 免费额度用完后，后续调用扣的是账户里的 300 元代金券，不会直接扣现金。注意不要开启「用完即停」——开了之后免费额度一用完模型就无法调用，300 元代金券也用不上了。这个开关默认是关的，保持默认即可。
 
 **Q：密钥丢了怎么办？**
+
 A：回到 [百炼密钥页面](https://bailian.console.aliyun.com/cn-beijing/flow-agent/settings/api-key) 重新创建一个，旧的可以删掉。
 
 **Q：获取不到模型列表？**
+
 A：检查 API 地址是否填的是「OpenAI 兼容地址」（不是 API Host 或 DashScope 地址），协议是否选了 OpenAI Chat Completions，密钥是否复制完整。
