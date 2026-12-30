@@ -1,8 +1,3 @@
-# 1. 顶层媒体库配置：启用本地图片上传与选择
-media:
-  input: public/uploads      # 本地图片在仓库中的存储路径
-  output: /uploads           # 写入文章 frontmatter 的公开访问路径
-
 content:
   - name: posts
     label: Posts
@@ -17,9 +12,7 @@ content:
       - name: description
         type: text
       - name: image
-        type: image
-        # 关键：添加一个清晰的描述，提示用户可以输入外部链接
-        description: "从媒体库选择/上传本地图片，或直接粘贴外部图片的 HTTPS 链接"
+        type: string
       - name: tags
         type: string
         list: true
